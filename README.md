@@ -43,11 +43,12 @@ ExecuTrace is a Python library and CLI tool that captures developer workflows an
 
 ## Documentation Website
 
-The full open source docs website (retro 70s style) lives in `website/` and can be deployed with GitHub Pages.
+The documentation site is at https://exectrace.w4nn4d13.in/ . It is built with MkDocs Material from the `docs/` folder and deployed with GitHub Pages.
 
-- Source: `website/index.html`
-- Hall of Fame data: `website/data/contributors.json`
-- Security Hall of Fame data: `website/data/security_hof.json`
+- Source: `docs/` and `mkdocs.yml`
+- Contributors: generated from the GitHub contributors list on every build
+- Security Hall of Fame: `docs/security.md`
+- Practice challenges: `docs/challenges/`
 
 ---
 

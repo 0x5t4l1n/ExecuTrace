@@ -1,0 +1,78 @@
+site_name: ExecuTrace
+site_description: Record terminal commands and file changes as a workflow, then replay it with dry-run, explain and smart modes.
+site_url: https://exectrace.w4nn4d13.in/
+repo_url: https://github.com/0x5t4l1n/ExecuTrace
+repo_name: 0x5t4l1n/ExecuTrace
+edit_uri: edit/main/docs/
+copyright: Command capture reads local shell history. Replay runs the commands stored in a workflow file.
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+  - privacy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+extra:
+  generator: false
+
+nav:
+  - Introduction:
+      - Overview: index.md
+  - Getting Started:
+      - Installation: installation.md
+      - Quickstart: quickstart.md
+  - Guides:
+      - Workflow Files: workflows.md
+      - Replaying: replaying.md
+      - Storage: storage.md
+  - Reference:
+      - CLI Reference: cli.md
+  - Safety and Security:
+      - Safety and Privacy: safety.md
+      - Security Policy: security.md
+  - Support:
+      - Troubleshooting: troubleshooting.md
+      - FAQ: faq.md
+  - Project:
+      - Contributing: contributing.md
+      - Contributors: contributors.md
+      - Challenges: challenges.md

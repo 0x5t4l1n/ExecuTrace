@@ -36,7 +36,7 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 |---|---|
 | 🐛 Bug fix | Open an issue first, then submit a PR |
 | ✨ New feature | Open a feature-request issue to discuss scope |
-| 📖 Documentation | Edit Markdown files or the `website/` source |
+| 📖 Documentation | Edit Markdown files in `docs/` |
 | 🧪 Tests | Add or improve tests in `test_comprehensive.py` |
 | 🔐 Security | See [Security Vulnerabilities](#security-vulnerabilities) |
 
@@ -87,11 +87,8 @@ ExecuTrace/
 │   ├── recorder/         # Session recording logic
 │   ├── storage/          # JSON & XML storage backends
 │   └── utils/            # Logging, interactive prompts
-├── website/              # Documentation website (GitHub Pages)
-│   ├── index.html
-│   └── data/
-│       ├── contributors.json
-│       └── security_hof.json
+├── docs/                 # Documentation site source (MkDocs Material)
+├── mkdocs.yml            # Documentation site configuration
 ├── test_comprehensive.py # Test suite
 ├── pyproject.toml        # Build & packaging configuration
 ├── CONTRIBUTING.md       # This file
@@ -179,10 +176,10 @@ Prefix categories: `feat`, `fix`, `docs`, `test`, `refactor`, `chore`, `ci`.
 
 ## Documentation
 
-The project documentation website lives in `website/`. It is a static HTML site deployed via GitHub Pages.
+The project documentation site lives in `docs/` and is built with MkDocs Material, then deployed with GitHub Pages.
 
-- To add yourself to the contributors list, update `website/data/contributors.json`.
-- For content changes, edit `website/index.html` and open a PR.
+- The contributors list is generated from GitHub on every build. Do not edit it by hand.
+- For content changes, edit the Markdown files in `docs/` and open a PR. Run `pip install mkdocs-material` and `mkdocs build --strict` first.
 
 ---
 

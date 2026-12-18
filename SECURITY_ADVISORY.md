@@ -21,8 +21,8 @@ This document defines how ExecuTrace handles vulnerability advisories.
 
 Contributors and researchers who responsibly disclose verified vulnerabilities are added to:
 
-- `website/data/security_hof.json`
-- website Security Hall of Fame section
+- the Security Hall of Fame section of `docs/security.md`
+- the project documentation site
 
 ## Advisory Template
 
